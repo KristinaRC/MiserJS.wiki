@@ -64,7 +64,7 @@ I never published an NPM package before, so I'll have to learn that to make it e
 
 The ***Classic Adventures Solution Archive*** (https://solutionarchive.com/game/id%2C359/Miser.html), has more information about *Miser*, including other ports, maps, and a few game solution files.
 
-### Article excerpt
+### COMPUTE! Article excerpt
 
 [***COMPUTE!***, October 1982, Issue 29, Page 137 (archive.org, direct to page)](https://archive.org/details/1982-10-compute-magazine/page/137/mode/1up)  
 Review: CURSOR: Issues 23 Through 28  
