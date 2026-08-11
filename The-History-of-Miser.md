@@ -75,7 +75,7 @@ Greensboro, NC
 
 Perhaps adventure style games have benefits beyond the social involvement and program solving. Because Miser and other adventure games have a restricted set of words that they understand, the player may know what to do, but not how to make the computer do it. This is similar to learning a programming language. The potential programmer may know what he/she wants the computer to do, but he/she must learn the words of the programming language used. Each computer language is a small subset of the language that humans know."
 
-### CURSOR 27 Cover Sheet
+### CURSOR 27 Cover Sheet Text
 
 MISER - Can you find all the treasure while you explore all the rooms? (Needs 16k) By Mary Jean Winter  
 Edited by Andy Stadler.
