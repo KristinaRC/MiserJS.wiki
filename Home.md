@@ -1,3 +1,5 @@
+# The History of Miser
+
 *Miser* was programmed in Commodore PET BASIC, by Mary Jean Winter, and released in August 1981 as one of the programs featured in *CURSOR* cassette magazine, Issue #27.  
 [(Direct to PDF, Page 63 at archive.org)](https://archive.org/download/cursor-issues/Cursor_Issues.pdf#page=63).
 
@@ -64,7 +66,7 @@ I never published an NPM package before, so I'll have to learn that to make it e
 
 The ***Classic Adventures Solution Archive*** (https://solutionarchive.com/game/id%2C359/Miser.html), has more information about *Miser*, including other ports, maps, and a few game solution files.
 
-### COMPUTE! Article excerpt
+## COMPUTE! Article excerpt
 
 [***COMPUTE!***, October 1982, Issue 29, Page 137 (archive.org, direct to page)](https://archive.org/details/1982-10-compute-magazine/page/137/mode/1up)  
 Review: CURSOR: Issues 23 Through 28  
@@ -75,7 +77,7 @@ Greensboro, NC
 
 Perhaps adventure style games have benefits beyond the social involvement and program solving. Because Miser and other adventure games have a restricted set of words that they understand, the player may know what to do, but not how to make the computer do it. This is similar to learning a programming language. The potential programmer may know what he/she wants the computer to do, but he/she must learn the words of the programming language used. Each computer language is a small subset of the language that humans know."
 
-### CURSOR 27 Cover Sheet Text
+## CURSOR 27 Cover Sheet Text
 
 MISER - Can you find all the treasure while you explore all the rooms? (Needs 16k) By Mary Jean Winter  
 Edited by Andy Stadler.
@@ -85,7 +87,7 @@ MISER (Requires 16k machine.) MISER 'tis the game of Adventure, and will keep yo
 
 Dedicated MISER freaks construct a map as they play so they know where they have been. And they are willing to try lots of different possible commands, just to see what the stupid machine really wants them to say. And they get rather excited when they think they've solved the puzzle.
 
-### Miscellaneous
+## Miscellaneous
 
 [***Mathematics Teaching 087***](https://atm.org.uk/Mathematics-Teaching-Journal-Archive/28732)  
 1979 reference to Mary Jean Winter and Glenda Lappan  
