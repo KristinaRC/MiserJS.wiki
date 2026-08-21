@@ -3,12 +3,12 @@
 *Miser* was programmed in Commodore PET BASIC, by Mary Jean Winter, and released in August 1981 as one of the programs featured in *CURSOR* cassette magazine, Issue #27.  
 [(Direct to PDF, Page 63 at archive.org)](https://archive.org/download/cursor-issues/Cursor_Issues.pdf#page=63).
 
+The BASIC program source code, at line 62005, mistakenly credited ***M.J. Lansing*** as the author, and this was shown on the title screen.
+
 The printed cover sheet that came with the CURSOR #27 cassette shows Mary Jean Winter as the author of Miser. 
-<img width="1280" height="600" alt="cursor_27_cover_sheet_miser_author_highlight" src="https://github.com/user-attachments/assets/41e8011e-6b0f-4604-a6dd-92c0d833b96d" />  
+<img width="640" height="auto" alt="cursor_27_cover_sheet_miser_author_highlight" src="https://github.com/user-attachments/assets/41e8011e-6b0f-4604-a6dd-92c0d833b96d" />  
 
 [( See the entire cover sheet at archive.org. )](https://archive.org/details/Cursor_Issue_01_thru_30/page/n62/mode/1up)
-
-The BASIC program source code, at line 62005, mistakenly credited ***M.J. Lansing*** as the author, and this was shown on the title screen.
 
 Later releases of Miser, in 1983, correctly attributed the author as ***M.J. Winter*** in the source code, and because of this, there was speculation on forums that Mary changed her name due to marriage. They just didn't see the CURSOR cover sheet from 1981, and were only referencing the BASIC source code listing and/or title screen.
 
