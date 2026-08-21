@@ -87,6 +87,11 @@ MISER (Requires 16k machine.) MISER 'tis the game of Adventure, and will keep yo
 
 Dedicated MISER freaks construct a map as they play so they know where they have been. And they are willing to try lots of different possible commands, just to see what the stupid machine really wants them to say. And they get rather excited when they think they've solved the puzzle.
 
+## 1983 Release for Commodore 64
+
+In the book 'Commodore 64 Fun and Games'.
+https://archive.org/details/Commodore_64_Fun_and_Games/page/n53/mode/2up
+
 ## Miscellaneous
 
 [***Mathematics Teaching 087***](https://atm.org.uk/Mathematics-Teaching-Journal-Archive/28732)  
