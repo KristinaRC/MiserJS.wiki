@@ -5,6 +5,8 @@
 
 The BASIC program source code, at line 62005, mistakenly credited ***M.J. Lansing*** as the author, and this was shown on the title screen.
 
+***There is no person named M.J. Lansing associated with this game.***
+
 The printed cover sheet that came with the CURSOR #27 cassette shows Mary Jean Winter as the author of Miser. 
 <img width="640" height="auto" alt="cursor_27_cover_sheet_miser_author_highlight" src="https://github.com/user-attachments/assets/41e8011e-6b0f-4604-a6dd-92c0d833b96d" />  
 
